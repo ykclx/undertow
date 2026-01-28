@@ -439,4 +439,8 @@ public interface UndertowLogger extends BasicLogger {
     @LogMessage(level = DEBUG)
     @Message(id = 5095, value = "SSLEngine delegated task was rejected")
     void sslEngineDelegatedTaskRejected(@Cause RejectedExecutionException ree);
+
+    @LogMessage(level = WARN)
+    @Message(id = 5096, value = "Configuration option is no longer supported: %s.")
+    void configurationNotSupported(String string);
 }
